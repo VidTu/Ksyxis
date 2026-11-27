@@ -101,7 +101,7 @@ sub   rsa4096/3F606403DCA455C8 2022-01-28 [E]
       72698241B4362188030EDEC23F606403DCA455C8
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Comment: com.google.errorprone:error_prone_annotations,com.google.errorprone:error_prone_parent
-Comment: https://github.com/google/error-prone/blob/v2.49.0/KEYS.txt
+Comment: https://github.com/google/error-prone/blob/v2.53.0/KEYS.txt
 
 mQINBGH0NlsBEACnLJ3vl/aV+4ytkJ6QSfDFHrwzSo1eEXyuFZ85mLijvgGuaKRr
 c9/lKed0MuyhLJ7YD752kcFCEIyPbjeqEFsBcgU/RWa1AEfaay4eMLBzLSOwCvhD
@@ -1266,7 +1266,7 @@ sub   rsa4096/8B2A34A7D4A9B8B3 2018-04-08 [E]
       4B3845F032F193D1BD7C9A618B2A34A7D4A9B8B3
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Comment: org.junit:junit-bom
-Comment: https://github.com/junit-team/junit-framework/blob/r6.1.0/KEYS
+Comment: https://github.com/junit-team/junit-framework/blob/r6.1.3/KEYS
 
 mQINBFrKW9IBEACkqUvM7hU1WqOOeb1gZ7pUsRliHuoUvYIrd+hdp+qhPmJ0NG0W
 YhZK5UtJBmqvtHKRkbwYxUuya9zlBmCfQFf0GpFKJ65JSrPSkZADI3aZ4aUkxIUw

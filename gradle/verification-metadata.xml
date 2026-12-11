@@ -112,34 +112,34 @@
             <sha512 value="9f0746ec8af7da36b71dc1dd948198347e3542575a88a52d13bbfb94ee3e4317800d13433ca39da54710eca93c8030158243187226aaeb1c1724bf77a828e962" origin="" reason=""/>
          </artifact>
       </component>
-      <component group="gradle" name="gradle" version="9.9.3">
-         <artifact name="gradle-9.9.3-all.zip">
+      <component group="gradle" name="gradle" version="9.9.4">
+         <artifact name="gradle-9.9.4-all.zip">
             <pgp value="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80"/>
-            <md5 value="9620be033285a7362ae769cf504bff50" origin="" reason=""/>
-            <sha1 value="4b6ad8287c3b977214b3bb37c0c01b0053846eb8" origin="" reason=""/>
-            <sha256 value="5b28389b6ce6c651f4b04d7d190462e436afca9282d16c2c646ca416fd9e2747" origin="" reason=""/>
-            <sha512 value="5a6df1ee6cb5ec52d429488f9b02c20106dfb3bbd623f2e9efc8f751e5d5bf329c42cb9fa0d3a4391ec02b6ee9aadbc847094af466a9ce8d5d96fcae47b4abbe" origin="" reason=""/>
+            <md5 value="72019b1a1f80568705a4e40b04c747d4" origin="" reason=""/>
+            <sha1 value="65580e7adda4ea5d4ea5fa0f3f83eb60a3e8ec40" origin="" reason=""/>
+            <sha256 value="69da9326e9172e435e986b750a438985ebd0b5ba2b908150f4e04b3be18f15d1" origin="" reason=""/>
+            <sha512 value="0ad118a1c40c7b7665866622950db6887964717d53dfcd23a84baff434469fa3e1843de05b4284eb51d268ad83a647eb7eafe51661e3b62899ca1d36e168c327" origin="" reason=""/>
          </artifact>
-         <artifact name="gradle-9.9.3-bin.zip">
+         <artifact name="gradle-9.9.4-bin.zip">
             <pgp value="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80"/>
-            <md5 value="50ff4b0bb4497e36549716d254048a55" origin="" reason=""/>
-            <sha1 value="73bf6feba81981464c97c4839ecdcaf1a1d38a1a" origin="" reason=""/>
-            <sha256 value="4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b" origin="" reason=""/>
-            <sha512 value="c6b30dab90ab7238537649259b11bbf821d9aa65015f90b7a1771c477764f7073ead0d2db767ba43bfdebef21ec3610ec5c0b31d3cb4ccacf419b478ae340412" origin="" reason=""/>
+            <md5 value="c7892701d7f9ead05a17ff4582142a7b" origin="" reason=""/>
+            <sha1 value="363465bd35da2e15e7009eb3b17a1617adee726b" origin="" reason=""/>
+            <sha256 value="b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b" origin="" reason=""/>
+            <sha512 value="38c4d4617ec20dfbab65d6f888b02baec0b19ea5e89ae42bc01030caebf0d0126a78b4b031411f9694f57cdca1fb0415a4460f88e5bbcc84e5a16cf9f2e8610d" origin="" reason=""/>
          </artifact>
-         <artifact name="gradle-9.9.3-docs.zip">
+         <artifact name="gradle-9.9.4-docs.zip">
             <pgp value="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80"/>
-            <md5 value="73b0f78dd90e9b30627d5d431bef5e46" origin="" reason=""/>
-            <sha1 value="3577325ce6eba65d3e59767804efa98e0d0799a7" origin="" reason=""/>
-            <sha256 value="38e4ffa8ef41db05bef413ceb6bd8c95ad008b03bea86dce57166e2730e3ccb4" origin="" reason=""/>
-            <sha512 value="9bff16fcead58d6566b5706afd7f00fdcccc4ff9c34f127e959e35ab25598c694a6813c76919ebec6ea3f491f0bbee75d339075293dd174a4cc69f444f0abbc0" origin="" reason=""/>
+            <md5 value="91587687f475d00ab04dd9fa3fa11d6a" origin="" reason=""/>
+            <sha1 value="9ecf90ca5f6aa423eb38ec483c6fd374b90801fe" origin="" reason=""/>
+            <sha256 value="e81bcf5e3819defc7b4ee552492f572d4e56e98315d7532ed15411d240cea3d2" origin="" reason=""/>
+            <sha512 value="e6409cb4a71800ed9c253a397128f2f1257501af0805dcae486f3dec06c6034654deb3ef094fb368c6e85fb9c8e478d74352b2033597f6794d13907f860cd20d" origin="" reason=""/>
          </artifact>
-         <artifact name="gradle-9.9.3-src.zip">
+         <artifact name="gradle-9.9.4-src.zip">
             <pgp value="F3FF33E96F18AA62DD580F9651FBF517CE6D6B80"/>
-            <md5 value="d6c9ca06fee7d90bb55400997a65825b" origin="" reason=""/>
-            <sha1 value="68077d47cd015f3efe361f36fd5cc5b166760a4b" origin="" reason=""/>
-            <sha256 value="323a8bd94850672413cb4961d2172aa54bc3786193d8ee66edc133c9b143c4d5" origin="" reason=""/>
-            <sha512 value="002745369c5bdc604b21d81dd2bd56a6683f97c418e7cb6e6239559ed9ef438021b0beb42517ff23dd7fc34e9834d30ec47d881ecc0284f546e1975e5d9d3146" origin="" reason=""/>
+            <md5 value="ae129c362094dcb30cdb56e5eacf736f" origin="" reason=""/>
+            <sha1 value="b8cb77fe5266ec47de819dc727ab59672bddc992" origin="" reason=""/>
+            <sha256 value="83bab661e3061e8523af54f5dc2c11ec226c2ad1256dc77401539b60afe1deb8" origin="" reason=""/>
+            <sha512 value="00bdb664946ff3ef4386e26785ded7ed6df0a1754db55b4d90d1fdc567615b5047d97b9da36ebaff71d6bfad918f9f73a83a538fd45eb7b9a01dcc23f90f2736" origin="" reason=""/>
          </artifact>
       </component>
       <component group="gradle.plugin.org.jetbrains.gradle.plugin.idea-ext" name="gradle-idea-ext" version="1.4.1">

@@ -142,6 +142,9 @@ AI (LLMs and agents) is allowed for creating both pull requests and issues,
 in part or in whole, as long as [contributing requirements](#contributing)
 are met, and the AI assistance is disclosed in the issue/PR description.
 
+While AI may be used to create issues and PRs, we ask that *you*
+(a human) review all issues and PRs right before posting. Thanks!
+
 ## Security
 
 Check out [SECURITY.md](https://github.com/VidTu/Ksyxis/blob/main/docs/SECURITY.md)

@@ -63,7 +63,8 @@ buildscript {
 
 // Repositories for dependencies.
 repositories {
-    mavenCentral()
+    maven("https://maven-central.storage-download.googleapis.com/maven2/") // Maven Central. (Mirror)
+    mavenCentral() // Maven Central. (Main)
     maven("https://repo.spongepowered.org/repository/maven-public/") // Mixin.
 }
 

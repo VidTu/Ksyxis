@@ -73,43 +73,43 @@
             <sha512 value="9c67e46232e2a402421e15cca55e67afab56330e1557e2de1e963c2f111b0b47d8ca08224232696b9b36b8add161f576fe62d17470717774ac13935b07eb3bca" origin="" reason=""/>
          </artifact>
       </component>
-      <component group="com.google.errorprone" name="error_prone_annotations" version="2.53.0">
-         <artifact name="error_prone_annotations-2.53.0-javadoc.jar">
+      <component group="com.google.errorprone" name="error_prone_annotations" version="2.54.0">
+         <artifact name="error_prone_annotations-2.54.0-javadoc.jar">
             <pgp value="EE0CA873074092F806F59B65D364ABAA39A47320"/>
-            <md5 value="fd38ae9843fd72698cbafdc2db36aec2" origin="" reason=""/>
-            <sha1 value="8b671a449f45214c61aeba3193825fb0a9067277" origin="" reason=""/>
-            <sha256 value="9f054c8e1c01da6e454e71cc0bcb80f6f7a2165483b4125c1a0736858aa28516" origin="" reason=""/>
-            <sha512 value="9440a86bc90657ae60b6d19e4bf08144ac1172c73634e67890a42af89f955b9be9c47fdc756053720491550736a76fc4f27079ede25d1fcbf84f6ab0b74d0f3e" origin="" reason=""/>
+            <md5 value="e54d4c02b237a2be8b1631077e1955fa" origin="" reason=""/>
+            <sha1 value="955f4aadaec5a56f327c181872bec641458baeb3" origin="" reason=""/>
+            <sha256 value="87a9816b0882fc2d81f5cee157ff4f4726332f177a0c70f31fe9b5f043176159" origin="" reason=""/>
+            <sha512 value="be6eba0921dd9a51f97c4fbe418f5ef016ae970188355393268cfb687f460b5fbcb2228870739091af9da9865ae816bedbadd9b669a38729e5237ec6c1a7a7a7" origin="" reason=""/>
          </artifact>
-         <artifact name="error_prone_annotations-2.53.0-sources.jar">
+         <artifact name="error_prone_annotations-2.54.0-sources.jar">
             <pgp value="EE0CA873074092F806F59B65D364ABAA39A47320"/>
-            <md5 value="20839db22eb082aa1ff08ccda69a839d" origin="" reason=""/>
-            <sha1 value="5842af2eff157f765c9f1f07a701beabac08a79b" origin="" reason=""/>
-            <sha256 value="f4a4dcf285872ce0d4c56b2bb061534268e7952a673fefbabe033307028704d7" origin="" reason=""/>
-            <sha512 value="1db6bb31e528c57185590de31940e10fd61f4d5074b65060d28aeae48ce0af4948ff7886cef950dc3a46c42824ec7c556c67097e275b2e62c936f8100db0173c" origin="" reason=""/>
+            <md5 value="5d5e98291d1969031bb76648011a2bba" origin="" reason=""/>
+            <sha1 value="49986235262e9d95437978ead82610997f3c68d9" origin="" reason=""/>
+            <sha256 value="373d2470d95a80320935869d5d5ce65214b4976298de1610866cfc2130086977" origin="" reason=""/>
+            <sha512 value="c8d1ee3af1d4d84713c4804311f492c980779c3d4ae9be020cd5991e1bd6f7116f3333360fd95358808b27245d6d815702084172c4b3b02c5239c741b17420dd" origin="" reason=""/>
          </artifact>
-         <artifact name="error_prone_annotations-2.53.0.jar">
+         <artifact name="error_prone_annotations-2.54.0.jar">
             <pgp value="EE0CA873074092F806F59B65D364ABAA39A47320"/>
-            <md5 value="0db194ed248e6544b90e87f9ad125386" origin="" reason=""/>
-            <sha1 value="3ef546c188f4b4e700bba2afc833e37d44d2a0dd" origin="" reason=""/>
-            <sha256 value="cd2d6921538eaa749a38b026c7a2bebad8c4d461add3177ddc07187755fac644" origin="" reason=""/>
-            <sha512 value="bf9908c86cd774b6b7509bc1fd838ebc23172db5ff4d4c6976b0923efcf5a6155a99df24d5aadc9edfd6c897222bcfdfbbaff6e29fdf9572df4ff16d37998a24" origin="" reason=""/>
+            <md5 value="4d8dd477e65594e21190bde89768d23c" origin="" reason=""/>
+            <sha1 value="81b49a19983fb5f311043ec5481fb41885c9798f" origin="" reason=""/>
+            <sha256 value="9f3877ad183ae1bd881f5fa609e3a912652e93b7b60029aa3b416c28adfa2829" origin="" reason=""/>
+            <sha512 value="30478293c0b9038f6e1da7881f264988c15ac859a47ae824660e26ab88b9500a6b73620471a3ccfeeb4bcf50325fde58fd1f975f315fcf97fd5bf7e66c185b75" origin="" reason=""/>
          </artifact>
-         <artifact name="error_prone_annotations-2.53.0.pom">
+         <artifact name="error_prone_annotations-2.54.0.pom">
             <pgp value="EE0CA873074092F806F59B65D364ABAA39A47320"/>
-            <md5 value="ad73d815a899e477edff101d8367bc1d" origin="" reason=""/>
-            <sha1 value="74bbfc61bf8278b9280d0b9126e8c224c7d414a7" origin="" reason=""/>
-            <sha256 value="e7d4dd76a13896841556c6a401201a38a582c1fe0124272106a84c856befcbe1" origin="" reason=""/>
-            <sha512 value="59ab097f84a2d5d42c4899e44f430930b88403852a892f842e33cefd4392a701790f4a3a6261e43723fe6a46ccb6fe7e3e2172fac8132c5a7995cf288fcce015" origin="" reason=""/>
+            <md5 value="5fbc6e44a3e0f40f38051e54ba5e8825" origin="" reason=""/>
+            <sha1 value="85841d327284dd31bb12f2135fa24a3709ce2a07" origin="" reason=""/>
+            <sha256 value="1f5309371f9ffbb16280e4cbce68578408b8c8eb3a344b527a23aa8483948e23" origin="" reason=""/>
+            <sha512 value="72e70d0b9b211a3099be9ba71497f23b88b3138f2bc706f6b7a4ecf834d5ecd0fe0484d7ecbd9328283e990a6b4999fb9989812379a135db00fd977f017f0cac" origin="" reason=""/>
          </artifact>
       </component>
-      <component group="com.google.errorprone" name="error_prone_parent" version="2.53.0">
-         <artifact name="error_prone_parent-2.53.0.pom">
+      <component group="com.google.errorprone" name="error_prone_parent" version="2.54.0">
+         <artifact name="error_prone_parent-2.54.0.pom">
             <pgp value="EE0CA873074092F806F59B65D364ABAA39A47320"/>
-            <md5 value="39d939344cc4d5fc6e7427a92c704c42" origin="" reason=""/>
-            <sha1 value="621282fcf9fb21ee6b86e3c821a1368ee26b3a5c" origin="" reason=""/>
-            <sha256 value="c84c5eafef63aecbe5c837e6e6bd2483d3bdd55111505e426ae1acfebd243fdd" origin="" reason=""/>
-            <sha512 value="9f0746ec8af7da36b71dc1dd948198347e3542575a88a52d13bbfb94ee3e4317800d13433ca39da54710eca93c8030158243187226aaeb1c1724bf77a828e962" origin="" reason=""/>
+            <md5 value="ad7202e0cde1691038f0c65c3dc3d67d" origin="" reason=""/>
+            <sha1 value="755f18d15c34db3723dbb2bf6f066cf3a996338b" origin="" reason=""/>
+            <sha256 value="2d02127b0c5c51d83f3581908a5fed90ce90306fa0a5c2eac4fe0dec83c46ecf" origin="" reason=""/>
+            <sha512 value="a97c53add66a67e6da6cd2a75f38906f9cfba5ba56159170081a52a60dfb828025a6272b8c54b93a143bff1c8a72c78fc2057f3a9e60a1518d37bbf043774c53" origin="" reason=""/>
          </artifact>
       </component>
       <component group="gradle" name="gradle" version="9.9.4">

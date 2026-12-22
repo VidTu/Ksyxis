@@ -46,7 +46,8 @@ description = "Speed up your world loading by removing unneeded chunks. (buildSr
 
 // Repositories for dependencies.
 repositories {
-    mavenCentral()
+    maven("https://maven-central.storage-download.googleapis.com/maven2/") // Maven Central. (Mirror)
+    mavenCentral() // Maven Central. (Main)
 }
 
 // Dependencies.

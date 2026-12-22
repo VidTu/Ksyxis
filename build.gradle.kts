@@ -63,11 +63,8 @@ buildscript {
 
 // Repositories for dependencies.
 repositories {
-    exclusiveContent { // Mixin.
-        forRepository {
-            maven("https://repo.spongepowered.org/repository/maven-public/")
-        }
-        filter {
+    maven("https://repo.spongepowered.org/repository/maven-public/") { // Mixin.
+        content {
             includeGroup("org.spongepowered")
         }
     }

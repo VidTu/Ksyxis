@@ -28,6 +28,13 @@
  */
 
 // Plugins.
+pluginManagement {
+    repositories {
+        maven("https://maven-central.storage-download.googleapis.com/maven2/") // Maven Central. (Mirror)
+        gradlePluginPortal() // Gradle Plugin Portal + Maven Central.
+    }
+}
+
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
